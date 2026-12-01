@@ -110,11 +110,18 @@ Training: 1990–2015. Testing: 2016 through January 1, 2020, 00:00 (the end of 
 Running the script generates performance metrics (RMSE, correlation and MAE), time-series and scatter plots, extreme-event comparisons, training runtimes and trained models in the `results/` folder. Smoke tests write to `results_smoke/`. No precomputed outputs are included in this repository.
 
 ---
+## Contributors
+
+This project was developed by Group Five as part of the CSC733/733E: Machine Learning course.
+
+- Taofiq D. Yusuf
+- Oyetayo T. Oyewo
+- Lawrence N. Udoh
+- Kevin B. Bigting
+- Subhrajyoti S. Kundu
+- Fiyinfoluwa E. Abisoye
 
 ## 🙌 Acknowledgment
 
 NOAA CO-OPS provides the observed water levels and astronomical tide predictions. ERA5 provides the meteorological forcing. The ADCIRC-derived NTR dataset was provided by Professor Peter Bacopoulos (CEDS/Institute of Water Resources).
 
-## Contact
-
-GitHub: [Taorah](https://github.com/Taorah)
