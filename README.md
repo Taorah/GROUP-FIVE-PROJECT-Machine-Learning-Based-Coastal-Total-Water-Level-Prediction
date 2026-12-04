@@ -121,7 +121,10 @@ This project was developed by Group Five as part of the CSC733/733E: Machine Lea
 - Subhrajyoti S. Kundu
 - Fiyinfoluwa E. Abisoye
 
-## 🙌 Acknowledgment
+## DataSet References
+## Tide and Obsrved TOTAL WATER LEVEL
+National Oceanic and Atmospheric Administration. (2006). Water levels: Panama City Beach, FL (Station 8729210). Tides & Currents. Retrieved November 8, 2026, from https://tidesandcurrents.noaa.gov/waterlevels.html?id=8729210 
+## ADCIRC FORCINGS FOR NTR WATER LEVEL
+Yusuf, T., Bacopoulos, P., and Brand, M. (2026). MET2MOD: A workflow for downloading ERA5 meteorological forcing and generating Oceanweather (OWI) forcing files for coastal models. GitHub repository: _https://github.com/Taorah/MET2MOD .
 
-NOAA CO-OPS provides the observed water levels and astronomical tide predictions. ERA5 provides the meteorological forcing. The ADCIRC-derived NTR dataset was provided by Professor Peter Bacopoulos (CEDS/Institute of Water Resources).
 
